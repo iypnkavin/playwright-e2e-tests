@@ -1,0 +1,19 @@
+{
+  "name": "playwright-e2e-tests",
+  "version": "1.0.0",
+  "description": "playwrigh e2e tests",
+  "keywords": [
+    "playwright",
+    "playwright-e2e",
+    "playwright-mcp"
+  ],
+  "license": "ISC",
+  "author": "iypn",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
